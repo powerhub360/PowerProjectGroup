@@ -1,0 +1,1416 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Search & share summary -->
+    <meta
+      name="description"
+      content="Power Project LLC is a multidisciplinary holding company operating at the intersection of film production, broadcast infrastructure, studio architecture, creative logistics, and original consumer products."
+    />
+
+    <!-- Open Graph (iMessage, Slack, LinkedIn, Facebook, Discord) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Power Project LLC" />
+    <meta
+      property="og:title"
+      content="Power Project LLC — Multidisciplinary Production, Systems & Creative Products"
+    />
+    <meta
+      property="og:description"
+      content="Six integrated divisions taking concepts from technical blueprint to broadcast and physical retail — Home to Betty Nwoks, GoodSpell Media, and RightUs Games."
+    />
+    <meta property="og:url" content="https://ponderproject.com/" />
+    <meta
+      property="og:image"
+      content="https://ponderproject.com/images/PowerProjectPreview.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <!-- X / Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Ponder Project LLC — Systems & Stories"
+    />
+    <meta
+      name="twitter:description"
+      content="Multidisciplinary production, broadcast systems, and creative products."
+    />
+    <meta
+      name="twitter:image"
+      content="https://ponderproject.com/images/PowerProjectPreview.png"
+    />
+
+    <title>
+      Power Project LLC — Multidisciplinary Production, Systems & Creative
+      Products
+    </title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts: Space Grotesk (Headlines), Inter (Body), JetBrains Mono (Technical Tags) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ["Inter", "sans-serif"],
+              display: ["Space Grotesk", "sans-serif"],
+              mono: ["JetBrains Mono", "monospace"],
+            },
+            colors: {
+              obsidian: "#0A0A0A",
+              charcoal: "#121212",
+              slateborder: "#242424",
+              accent: "#FF4D00", // International Signal Orange accent
+            },
+          },
+        },
+      };
+    </script>
+
+    <style>
+      /* Custom subtle grid background & monochrome utilities */
+      .bg-arch-grid {
+        background-size: 48px 48px;
+        background-image:
+          linear-gradient(
+            to right,
+            rgba(255, 255, 255, 0.03) 1px,
+            transparent 1px
+          ),
+          linear-gradient(
+            to bottom,
+            rgba(255, 255, 255, 0.03) 1px,
+            transparent 1px
+          );
+      }
+      .monochrome-img {
+        filter: grayscale(100%) contrast(115%);
+        transition:
+          filter 0.4s ease,
+          transform 0.5s ease;
+      }
+      .group:hover .monochrome-img {
+        filter: grayscale(100%) contrast(130%);
+        transform: scale(1.03);
+      }
+    </style>
+  </head>
+  <body
+    class="bg-obsidian text-neutral-100 font-sans antialiased selection:bg-accent selection:text-white"
+  >
+    <!-- =====================================================================
+       1. NAVIGATION HEADER (5-Item Architectural Bar + Divisions Dropdown)
+  ====================================================================== -->
+    <header
+      class="fixed top-0 inset-x-0 z-50 bg-obsidian/90 backdrop-blur-md border-b border-slateborder"
+    >
+      <div
+        class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between"
+      >
+        <!-- Brand Wordmark -->
+        <a href="#" class="flex items-center gap-3 group">
+          <div
+            class="w-8 h-8 border border-white flex items-center justify-center font-mono text-xs font-medium group-hover:bg-accent group-hover:border-accent transition-colors"
+          >
+            PP
+          </div>
+          <div class="flex flex-col">
+            <span
+              class="font-display font-bold tracking-tight text-lg leading-none"
+              >POWER PROJECT</span
+            >
+            <span
+              class="font-mono text-[10px] text-neutral-500 tracking-widest uppercase mt-0.5"
+              >LLC // EST. STUDIO</span
+            >
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex items-center gap-8 text-sm">
+          <!-- Divisions Hover Trigger -->
+          <div class="relative group py-7">
+            <a
+              href="#divisions"
+              class="flex items-center gap-1.5 text-neutral-300 hover:text-white transition-colors"
+            >
+              <span>Divisions</span>
+              <span class="font-mono text-[11px] text-neutral-500">(06)</span>
+            </a>
+            <!-- Mega Dropdown -->
+            <div
+              class="invisible opacity-0 group-hover:visible group-hover:opacity-100 transition-all duration-200 absolute left-1/2 -translate-x-1/2 top-full w-[680px] bg-charcoal border border-slateborder shadow-2xl p-6 grid grid-cols-2 gap-4"
+            >
+              <a
+                href="#divisions"
+                class="p-3 hover:bg-neutral-900 border border-transparent hover:border-slateborder transition"
+              >
+                <span class="font-mono text-xs text-accent">01 //</span>
+                <p class="font-display font-medium text-white mt-1">
+                  Media Production & Film
+                </p>
+                <p class="text-xs text-neutral-400 mt-0.5">
+                  Narrative, commercial & post-production.
+                </p>
+              </a>
+              <a
+                href="#divisions"
+                class="p-3 hover:bg-neutral-900 border border-transparent hover:border-slateborder transition"
+              >
+                <span class="font-mono text-xs text-accent">02 //</span>
+                <p class="font-display font-medium text-white mt-1">
+                  Studio Design & Procurement
+                </p>
+                <p class="text-xs text-neutral-400 mt-0.5">
+                  Turnkey setup & live broadcast infrastructure.
+                </p>
+              </a>
+              <a
+                href="#divisions"
+                class="p-3 hover:bg-neutral-900 border border-transparent hover:border-slateborder transition"
+              >
+                <span class="font-mono text-xs text-accent">03 //</span>
+                <p class="font-display font-medium text-white mt-1">
+                  Strategic Design & Branding
+                </p>
+                <p class="text-xs text-neutral-400 mt-0.5">
+                  Design thinking, Visual identity, brand positioning.
+                </p>
+              </a>
+              <a
+                href="#divisions"
+                class="p-3 hover:bg-neutral-900 border border-transparent hover:border-slateborder transition"
+              >
+                <span class="font-mono text-xs text-accent">04 //</span>
+                <p class="font-display font-medium text-white mt-1">
+                  Digital & Interactive Media
+                </p>
+                <p class="text-xs text-neutral-400 mt-0.5">
+                  High-converting websites, landing pages, Digital products.
+                </p>
+              </a>
+              <a
+                href="#divisions"
+                class="p-3 hover:bg-neutral-900 border border-transparent hover:border-slateborder transition"
+              >
+                <span class="font-mono text-xs text-accent">05 //</span>
+                <p class="font-display font-medium text-white mt-1">
+                  Consultancy & Sector Support
+                </p>
+                <p class="text-xs text-neutral-400 mt-0.5">
+                  Advisory, Education & Non-Profit programs.
+                </p>
+              </a>
+              <a
+                href="#divisions"
+                class="p-3 hover:bg-neutral-900 border border-transparent hover:border-slateborder transition"
+              >
+                <span class="font-mono text-xs text-accent">06 //</span>
+                <p class="font-display font-medium text-white mt-1">
+                  Campaign & Creative Products
+                </p>
+                <p class="text-xs text-neutral-400 mt-0.5">
+                  Apparel, enamel pins, board & interactive games.
+                </p>
+              </a>
+            </div>
+          </div>
+
+          <a
+            href="#work"
+            class="text-neutral-300 hover:text-white transition-colors"
+            >Selected Work</a
+          >
+          <a
+            href="#products"
+            class="text-neutral-300 hover:text-white transition-colors"
+            >Products</a
+          >
+          <a
+            href="#about"
+            class="text-neutral-300 hover:text-white transition-colors"
+            >About</a
+          >
+        </nav>
+
+        <!-- Primary CTA -->
+        <div class="flex items-center gap-4">
+          <a
+            href="#contact"
+            class="px-5 py-2.5 bg-white text-black font-medium text-xs uppercase tracking-wider hover:bg-accent hover:text-white transition-colors"
+          >
+            Start a Project
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- =====================================================================
+       2. HERO SECTION
+  ====================================================================== -->
+    <section
+      class="relative pt-36 pb-24 md:pt-48 md:pb-32 border-b border-slateborder bg-arch-grid overflow-hidden"
+    >
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="flex items-center gap-3 mb-8">
+          <span class="w-2 h-2 rounded-full bg-accent animate-pulse"></span>
+          <span
+            class="font-mono text-xs uppercase tracking-widest text-neutral-400"
+          >
+            Integrated Media • Broadcast Systems • Tactile Products
+          </span>
+        </div>
+
+        <h1
+          class="font-display text-5xl sm:text-7xl md:text-8xl font-bold tracking-tight leading-[0.95] max-w-5xl"
+        >
+          Delivering Systems &amp Stories That
+          <span class="text-neutral-500">Shape Your World.</span>
+        </h1>
+
+        <div
+          class="mt-12 pt-8 border-t border-slateborder grid grid-cols-1 md:grid-cols-12 gap-8 items-end"
+        >
+          <p
+            class="md:col-span-7 text-lg md:text-xl text-neutral-300 font-light leading-relaxed"
+          >
+            Power Project LLC is a multidisciplinary holding company operating
+            at the intersection of film production, broadcast infrastructure,
+            studio architecture, creative logistics, and original consumer
+            products.
+          </p>
+          <div class="md:col-span-5 flex flex-wrap md:justify-end gap-4">
+            <a
+              href="#divisions"
+              class="px-6 py-3.5 border border-white text-sm font-medium hover:bg-white hover:text-black transition-colors"
+            >
+              Explore 06 Divisions
+            </a>
+            <a
+              href="#products"
+              class="px-6 py-3.5 bg-charcoal border border-slateborder text-sm font-medium text-neutral-300 hover:border-white hover:text-white transition-colors"
+            >
+              View Product Catalog →
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+       3. THE 6-DIVISION ARCHITECTURAL BENTO MATRIX
+  ====================================================================== -->
+    <section id="divisions" class="py-24 md:py-32 border-b border-slateborder">
+      <div class="max-w-7xl mx-auto px-6">
+        <!-- Section Header -->
+        <div
+          class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6"
+        >
+          <div>
+            <span
+              class="font-mono text-xs text-accent uppercase tracking-widest"
+              >Capabilities Matrix</span
+            >
+            <h2
+              class="font-display text-3xl md:text-5xl font-bold tracking-tight mt-2"
+            >
+              Six Specialized Verticals
+            </h2>
+          </div>
+          <p class="text-neutral-400 text-sm max-w-md">
+            Engineered to operate independently or as an end-to-end
+            pipeline—taking concepts from technical blueprint to broadcast and
+            physical retail.
+          </p>
+        </div>
+
+        <!-- 3x2 Symmetrical Bordered Grid -->
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 border-t border-l border-slateborder"
+        >
+          <!-- 01. Media Production & Film -->
+          <div
+            class="group relative p-8 md:p-10 border-r border-b border-slateborder bg-obsidian hover:bg-charcoal transition-colors flex flex-col justify-between min-h-[320px]"
+          >
+            <div>
+              <div
+                class="flex items-center justify-between font-mono text-xs text-neutral-500 mb-6"
+              >
+                <span>DIV // 01</span>
+                <span
+                  class="group-hover:text-accent group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform text-base"
+                  >↗</span
+                >
+              </div>
+              <h3
+                class="font-display text-2xl font-semibold text-white group-hover:text-accent transition-colors"
+              >
+                Media Production &amp; Film
+              </h3>
+              <p class="mt-4 text-sm text-neutral-400 leading-relaxed">
+                Full-cycle cinema, commercial directing, documentary
+                storytelling, and high-throughput post-production finishing for
+                brands and networks.
+              </p>
+            </div>
+            <div
+              class="mt-8 pt-4 border-t border-slateborder/60 flex flex-wrap gap-2 font-mono text-[11px] text-neutral-400"
+            >
+              <span>Film</span> • <span>Commercial</span> •
+              <span>Post-Production</span>
+            </div>
+          </div>
+
+          <!-- 02. Studio Design & Procurement -->
+          <div
+            class="group relative p-8 md:p-10 border-r border-b border-slateborder bg-obsidian hover:bg-charcoal transition-colors flex flex-col justify-between min-h-[320px]"
+          >
+            <div>
+              <div
+                class="flex items-center justify-between font-mono text-xs text-neutral-500 mb-6"
+              >
+                <span>DIV // 02</span>
+                <span
+                  class="group-hover:text-accent group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform text-base"
+                  >↗</span
+                >
+              </div>
+              <h3
+                class="font-display text-2xl font-semibold text-white group-hover:text-accent transition-colors"
+              >
+                Studio Design & Procurement
+              </h3>
+              <p class="mt-4 text-sm text-neutral-400 leading-relaxed">
+                Turnkey space buildouts, AV gear sourcing, and full technical
+                setup for podcasts, live events, and bespoke broadcast systems
+                setups.
+              </p>
+            </div>
+            <div
+              class="mt-8 pt-4 border-t border-slateborder/60 flex flex-wrap gap-2 font-mono text-[11px] text-neutral-400"
+            >
+              <span>Podcast </span> • <span>Live Ops</span> •
+              <span>Broadcast & AV Install</span>
+            </div>
+          </div>
+
+          <!-- 03. Strategic Design & Branding -->
+          <div
+            class="group relative p-8 md:p-10 border-r border-b border-slateborder bg-obsidian hover:bg-charcoal transition-colors flex flex-col justify-between min-h-[320px]"
+          >
+            <div>
+              <div
+                class="flex items-center justify-between font-mono text-xs text-neutral-500 mb-6"
+              >
+                <span>DIV // 03</span>
+                <span
+                  class="group-hover:text-accent group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform text-base"
+                  >↗</span
+                >
+              </div>
+              <h3
+                class="font-display text-2xl font-semibold text-white group-hover:text-accent transition-colors"
+              >
+                Strategic Design & Branding
+              </h3>
+              <p class="mt-4 text-sm text-neutral-400 leading-relaxed">
+                Design thinking, Visual identity, brand positioning, creative
+                direction, and campaign architecture built for growth-focused
+                organizations.
+              </p>
+            </div>
+            <div
+              class="mt-8 pt-4 border-t border-slateborder/60 flex flex-wrap gap-2 font-mono text-[11px] text-neutral-400"
+            >
+              <span>Design </span> • <span>Brand Identity</span> •
+              <span>Creative Direction</span>
+            </div>
+          </div>
+
+          <!-- 04. Digital & Interactive Media -->
+          <div
+            class="group relative p-8 md:p-10 border-r border-b border-slateborder bg-obsidian hover:bg-charcoal transition-colors flex flex-col justify-between min-h-[320px]"
+          >
+            <div>
+              <div
+                class="flex items-center justify-between font-mono text-xs text-neutral-500 mb-6"
+              >
+                <span>DIV // 04</span>
+                <span
+                  class="group-hover:text-accent group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform text-base"
+                  >↗</span
+                >
+              </div>
+              <h3
+                class="font-display text-2xl font-semibold text-white group-hover:text-accent transition-colors"
+              >
+                Digital & Interactive Media
+              </h3>
+              <p class="mt-4 text-sm text-neutral-400 leading-relaxed">
+                High-converting websites, landing pages, pitch decks, and
+                interactive experiences engineered for modern digital products.
+              </p>
+            </div>
+            <div
+              class="mt-8 pt-4 border-t border-slateborder/60 flex flex-wrap gap-2 font-mono text-[11px] text-neutral-400"
+            >
+              <span>Websites </span> • <span>Landing Pages </span> •
+              <span>Presentations</span>
+            </div>
+          </div>
+
+          <!-- 05. Consultancy & Sector Support (Includes Education & Non-Profit) -->
+          <div
+            class="group relative p-8 md:p-10 border-r border-b border-slateborder bg-obsidian hover:bg-charcoal transition-colors flex flex-col justify-between min-h-[320px]"
+          >
+            <div>
+              <div
+                class="flex items-center justify-between font-mono text-xs text-neutral-500 mb-6"
+              >
+                <span>DIV // 05</span>
+                <span
+                  class="group-hover:text-accent group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform text-base"
+                  >↗</span
+                >
+              </div>
+              <h3
+                class="font-display text-2xl font-semibold text-white group-hover:text-accent transition-colors"
+              >
+                Consultancy &amp; Sector Support
+              </h3>
+              <p class="mt-4 text-sm text-neutral-400 leading-relaxed">
+                Strategic creative advisory and dedicated
+                <strong class="text-neutral-200 font-medium"
+                  >Education &amp; Non-Profit Support</strong
+                >—empowering schools, labs, and mission-driven institutions with
+                sustainable media programs.
+              </p>
+            </div>
+            <div
+              class="mt-8 pt-4 border-t border-slateborder/60 flex flex-wrap gap-2 font-mono text-[11px] text-neutral-400"
+            >
+              <span>Education</span> • <span>Non-Profit</span> •
+              <span>Advisory</span>
+            </div>
+          </div>
+
+          <!-- 06. Campaign & Creative Products -->
+          <div
+            class="group relative p-8 md:p-10 border-r border-b border-slateborder bg-obsidian hover:bg-charcoal transition-colors flex flex-col justify-between min-h-[320px]"
+          >
+            <div>
+              <div
+                class="flex items-center justify-between font-mono text-xs text-neutral-500 mb-6"
+              >
+                <span>DIV // 06</span>
+                <span
+                  class="group-hover:text-accent group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform text-base"
+                  >↗</span
+                >
+              </div>
+              <h3
+                class="font-display text-2xl font-semibold text-white group-hover:text-accent transition-colors"
+              >
+                Campaign &amp; Creative Products
+              </h3>
+              <p class="mt-4 text-sm text-neutral-400 leading-relaxed">
+                Design, manufacturing, and direct release of heavyweight
+                apparel, collectible enamel pins, and original tabletop &amp;
+                interactive games.
+              </p>
+            </div>
+            <div
+              class="mt-8 pt-4 border-t border-slateborder/60 flex flex-wrap gap-2 font-mono text-[11px] text-neutral-400"
+            >
+              <span>Apparel &amp; Pins</span> • <span>Board Games</span> •
+              <span>Campaigns</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+     4. PRODUCT SHOWCASE / FIND YOUR FAVES (Division 06 Catalog — PepsiCo Grid)
+====================================================================== -->
+    <section
+      id="products"
+      class="py-16 sm:py-24 md:py-32 bg-white text-neutral-950 border-b border-neutral-200 overflow-x-clip"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 min-w-0">
+        <!-- Section Header & Filter Pills -->
+        <div
+          class="flex flex-col md:flex-row md:items-end justify-between gap-6"
+        >
+          <div class="max-w-2xl">
+            <div
+              class="inline-flex items-center gap-2 font-mono text-[11px] sm:text-xs uppercase tracking-widest text-neutral-500 mb-2"
+            >
+              <span>DIV // 06</span>
+              <span>•</span>
+              <span>PRODUCTS &amp; IP</span>
+            </div>
+            <h2
+              class="font-display text-3xl sm:text-4xl md:text-6xl font-extrabold tracking-tight uppercase text-neutral-950 break-words"
+            >
+              Find Your Faves
+            </h2>
+            <p class="text-xs sm:text-sm md:text-base text-neutral-600 mt-3">
+              Explore our flagship brands, media properties, games, and creative
+              releases.
+            </p>
+          </div>
+
+          <!-- Pill Filter Bar -->
+          <div
+            class="flex items-center justify-start gap-1.5 font-mono text-[11px] sm:text-xs overflow-x-auto max-w-full no-scrollbar"
+          >
+            <button
+              type="button"
+              data-filter="all"
+              aria-pressed="true"
+              class="fav-filter shrink-0 whitespace-nowrap px-3.5 sm:px-4 py-1.5 rounded-full bg-neutral-950 text-white font-medium transition-colors cursor-pointer"
+            >
+              All Brands
+            </button>
+            <button
+              type="button"
+              data-filter="brands"
+              aria-pressed="false"
+              class="fav-filter shrink-0 whitespace-nowrap px-3.5 sm:px-4 py-1.5 rounded-full text-neutral-600 hover:text-neutral-950 hover:bg-neutral-100 transition-colors cursor-pointer"
+            >
+              Brands
+            </button>
+            <button
+              type="button"
+              data-filter="media"
+              aria-pressed="false"
+              class="fav-filter shrink-0 whitespace-nowrap px-3.5 sm:px-4 py-1.5 rounded-full text-neutral-600 hover:text-neutral-950 hover:bg-neutral-100 transition-colors cursor-pointer"
+            >
+              Media
+            </button>
+            <button
+              type="button"
+              data-filter="games"
+              aria-pressed="false"
+              class="fav-filter shrink-0 whitespace-nowrap px-3.5 sm:px-4 py-1.5 rounded-full text-neutral-600 hover:text-neutral-950 hover:bg-neutral-100 transition-colors cursor-pointer"
+            >
+              Games
+            </button>
+            <button
+              type="button"
+              data-filter="drops"
+              aria-pressed="false"
+              class="fav-filter shrink-0 whitespace-nowrap px-3.5 sm:px-4 py-1.5 rounded-full text-neutral-600 hover:text-neutral-950 hover:bg-neutral-100 transition-colors cursor-pointer"
+            >
+              Drops &amp; More
+            </button>
+          </div>
+        </div>
+
+        <!-- PepsiCo-Style Portfolio Showcase Grid -->
+        <div
+          id="favGrid"
+          class="mt-10 sm:mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8"
+        >
+          <!-- Populated dynamically via script below -->
+        </div>
+      </div>
+    </section>
+
+    <style>
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+
+      .fav-filter[aria-pressed="true"],
+      .fav-filter[aria-pressed="true"]:hover {
+        background-color: #0a0a0a;
+        color: #ffffff;
+      }
+
+      /* Subtle grey & black prism rim on hover */
+      .fav-prism-tile {
+        position: relative;
+        isolation: isolate;
+      }
+
+      .fav-prism-tile::before {
+        content: "";
+        position: absolute;
+        inset: -2px;
+        border-radius: inherit;
+        padding: 2px;
+        background: conic-gradient(
+          from var(--prism-angle, 0deg),
+          rgba(10, 10, 10, 0.85),
+          rgba(163, 163, 163, 0.75),
+          rgba(38, 38, 38, 0.85),
+          rgba(212, 212, 212, 0.8),
+          rgba(64, 64, 64, 0.8),
+          rgba(10, 10, 10, 0.85)
+        );
+        -webkit-mask:
+          linear-gradient(#fff 0 0) content-box,
+          linear-gradient(#fff 0 0);
+        -webkit-mask-composite: xor;
+        mask:
+          linear-gradient(#fff 0 0) content-box,
+          linear-gradient(#fff 0 0);
+        mask-composite: exclude;
+        opacity: 0;
+        transition: opacity 300ms ease;
+        pointer-events: none;
+        z-index: 2;
+      }
+
+      .fav-prism-tile:hover::before {
+        opacity: 1;
+        animation: prismSpin 5s linear infinite;
+      }
+
+      @keyframes prismSpin {
+        0% {
+          --prism-angle: 0deg;
+        }
+        100% {
+          --prism-angle: 360deg;
+        }
+      }
+
+      @property --prism-angle {
+        syntax: "<angle>";
+        initial-value: 0deg;
+        inherits: false;
+      }
+    </style>
+
+    <script>
+      (function () {
+        const products = [
+          {
+            id: "betty-nwoks",
+            code: "BRAND // PP-B01",
+            category: "brands",
+            name: "Betty Nwoks",
+            url: "./products/betty-nwoks.html",
+            tagline:
+              "Bespoke design, signature releases, and cultural storytelling.",
+            meta: "Flagship Brand • Identity & Releases",
+            logoText: "BETTY NWOKS",
+            logoImg: "./images/BettyNwoks.png",
+            fillScale: "scale-125",
+          },
+          {
+            id: "goodspell-media",
+            code: "MEDIA // PP-M01",
+            category: "media",
+            name: "GoodSpell Media",
+            url: "./products/goodspell-media.html",
+            tagline:
+              "Original shows, audio/visual series, and narrative production.",
+            meta: "Media House • Shows & Broadcast",
+            logoText: "GOODSPELL MEDIA",
+            logoImg: "./images/Goodspell.png",
+            fillScale: "scale-105",
+          },
+          {
+            id: "rightus-game",
+            code: "GAME // PP-G01",
+            category: "games",
+            name: "PowerPlay Game",
+            url: "./products/rightus-game.html",
+            tagline:
+              "Interactive play system built for group sessions, debates, and strategy.",
+            meta: "Game System • Tabletop & Interactive",
+            logoText: "RIGHTUS GAME",
+            logoImg: "./images/PowerPlay.png",
+            fillScale: "scale-105",
+          },
+        ];
+
+        const gridEl = document.getElementById("favGrid");
+        const filterBtns = document.querySelectorAll(".fav-filter");
+
+        function renderMedia(item) {
+          const scaleClass = item.fillScale || "scale-105";
+          if (item.logoImg) {
+            return `
+              <img
+                src="${item.logoImg}"
+                alt="${item.name} logo"
+                class="w-full h-full object-contain ${scaleClass} transition-all duration-300 ease-out group-hover:scale-[1.08] group-hover:brightness-0 group-hover:invert"
+              />
+            `;
+          }
+          return `
+            <span class="font-display text-xl sm:text-2xl font-bold tracking-tight text-neutral-950 transition-colors duration-300 group-hover:text-white">
+              ${item.logoText}
+            </span>
+          `;
+        }
+
+        function renderGrid(category) {
+          const items =
+            category === "all"
+              ? products
+              : products.filter((p) => p.category === category);
+
+          gridEl.innerHTML = items
+            .map((item) => {
+              const href = item.url || `#product-${item.id}`;
+              return `
+                <a
+                  href="${href}"
+                  aria-label="Explore ${item.name}"
+                  class="group block focus:outline-none"
+                >
+                  <div class="fav-prism-tile aspect-square w-full rounded-3xl bg-neutral-100 p-8 sm:p-10 flex items-center justify-center overflow-hidden transition-colors duration-300 group-hover:bg-neutral-950">
+                    ${renderMedia(item)}
+                  </div>
+                  <div class="mt-4 flex items-start justify-between gap-4">
+                    <div class="min-w-0">
+                      <span class="font-mono text-[10px] uppercase tracking-widest text-neutral-500">
+                        ${item.code}
+                      </span>
+                      <h3 class="font-display text-xl sm:text-2xl font-bold text-neutral-950 mt-0.5 group-hover:text-accent transition-colors">
+                        ${item.name}
+                      </h3>
+                      <p class="text-xs sm:text-sm text-neutral-600 mt-1 line-clamp-2">
+                        ${item.tagline}
+                      </p>
+                    </div>
+                    <span
+                      aria-hidden="true"
+                      class="shrink-0 mt-5 w-9 h-9 rounded-full bg-neutral-100 text-neutral-950 flex items-center justify-center text-sm transition-all duration-300 group-hover:bg-neutral-950 group-hover:text-white group-hover:translate-x-0.5"
+                    >
+                      →
+                    </span>
+                  </div>
+                </a>
+              `;
+            })
+            .join("");
+        }
+
+        filterBtns.forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const category = btn.getAttribute("data-filter");
+            filterBtns.forEach((b) => {
+              b.setAttribute("aria-pressed", "false");
+              b.classList.remove("bg-neutral-950", "text-white", "font-medium");
+              b.classList.add(
+                "text-neutral-600",
+                "hover:text-neutral-950",
+                "hover:bg-neutral-100",
+              );
+            });
+            btn.setAttribute("aria-pressed", "true");
+            btn.classList.remove(
+              "text-neutral-600",
+              "hover:text-neutral-950",
+              "hover:bg-neutral-100",
+            );
+            btn.classList.add("bg-neutral-950", "text-white", "font-medium");
+            renderGrid(category);
+          });
+        });
+
+        renderGrid("all");
+      })();
+    </script>
+
+    <!-- =====================================================================
+       5. SELECTED WORKS & CASE STUDIES (Cross-Division Proof)
+  ====================================================================== -->
+    <section
+      id="work"
+      class="py-24 md:py-32 border-b border-slateborder bg-obsidian"
+    >
+      <div class="max-w-7xl mx-auto px-6">
+        <div
+          class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6"
+        >
+          <div>
+            <span
+              class="font-mono text-xs text-accent uppercase tracking-widest"
+              >Deployments &amp; Case Studies</span
+            >
+            <h2
+              class="font-display text-3xl md:text-5xl font-bold tracking-tight mt-2"
+            >
+              Selected Works
+            </h2>
+          </div>
+          <a
+            href="#contact"
+            class="font-mono text-xs uppercase tracking-wider text-neutral-400 hover:text-white transition-colors"
+          >
+            Request Full Capabilities Deck ↗
+          </a>
+        </div>
+
+        <div class="space-y-6">
+          <!-- Case Study Row 1 -->
+          <div
+            class="group border border-slateborder bg-charcoal/50 hover:border-neutral-500 transition-colors p-6 md:p-8 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center"
+          >
+            <div class="lg:col-span-2 font-mono text-xs text-neutral-500">
+              CASE // 2019-02
+            </div>
+            <div class="lg:col-span-5">
+              <h3
+                class="font-display text-xl md:text-2xl font-semibold text-white group-hover:text-accent transition-colors"
+              >
+                The "Channels Virtual Reality" (VR) Project
+              </h3>
+              <p class="text-sm text-neutral-400 mt-1">
+                Broadcast Innovation deploying virtual reality and
+                multi-dimensional graphics technology to enhance the Channels TV
+                2019 Nigeria general election coverage.
+              </p>
+            </div>
+            <div class="lg:col-span-3 flex flex-wrap gap-2">
+              <span
+                class="px-2.5 py-1 bg-obsidian border border-slateborder font-mono text-[10px] text-neutral-300"
+                >02. BROADCAST</span
+              >
+              <span
+                class="px-2.5 py-1 bg-obsidian border border-slateborder font-mono text-[10px] text-neutral-300"
+                >03. STUDIO</span
+              >
+              <span
+                class="px-2.5 py-1 bg-obsidian border border-slateborder font-mono text-[10px] text-neutral-300"
+                >06. PRODUCTS</span
+              >
+            </div>
+            <div class="lg:col-span-2 lg:text-right">
+              <span
+                class="font-mono text-xs text-white group-hover:text-accent"
+              >
+                <a
+                  href="https://www.youtube.com/watch?v=Ef5eX48mxR4"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-inherit no-underline"
+                  >VIEW SPECS →</a
+                >
+              </span>
+            </div>
+          </div>
+
+          <!-- Case Study Row 2 -->
+          <div
+            class="group border border-slateborder bg-charcoal/50 hover:border-neutral-500 transition-colors p-6 md:p-8 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center"
+          >
+            <div class="lg:col-span-2 font-mono text-xs text-neutral-500">
+              CASE // 2024-06
+            </div>
+            <div class="lg:col-span-5">
+              <h3
+                class="font-display text-xl md:text-2xl font-semibold text-white group-hover:text-accent transition-colors"
+              >
+                Podcast Plus Media Ad Productions
+              </h3>
+              <p class="text-sm text-neutral-400 mt-1">
+                Production of TV commercials and promotional video content for
+                the Garfield Bowen & Associate owned Podcast Plus Media.
+              </p>
+            </div>
+            <div class="lg:col-span-3 flex flex-wrap gap-2">
+              <span
+                class="px-2.5 py-1 bg-obsidian border border-slateborder font-mono text-[10px] text-neutral-300"
+                >01. FILM</span
+              >
+              <span
+                class="px-2.5 py-1 bg-obsidian border border-slateborder font-mono text-[10px] text-neutral-300"
+                >03. STUDIO
+              </span>
+            </div>
+            <div class="lg:col-span-2 lg:text-right">
+              <span
+                class="font-mono text-xs text-white group-hover:text-accent"
+              >
+                <a
+                  href="https://www.youtube.com/@DexterOhaeri"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-inherit no-underline"
+                  >VIEW SPECS →</a
+                >
+              </span>
+            </div>
+          </div>
+
+          <!-- Case Study Row 3 -->
+          <div
+            class="group border border-slateborder bg-charcoal/50 hover:border-neutral-500 transition-colors p-6 md:p-8 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center"
+          >
+            <div class="lg:col-span-2 font-mono text-xs text-neutral-500">
+              CASE // 2025-10
+            </div>
+            <div class="lg:col-span-5">
+              <h3
+                class="font-display text-xl md:text-2xl font-semibold text-white group-hover:text-accent transition-colors"
+              >
+                The "High Table Podcast" Production
+              </h3>
+              <p class="text-sm text-neutral-400 mt-1">
+                Full-scale Podcast production of the Drive Foundation for
+                Leadership Advancement & Empowerment.
+              </p>
+            </div>
+            <div class="lg:col-span-3 flex flex-wrap gap-2">
+              <span
+                class="px-2.5 py-1 bg-obsidian border border-slateborder font-mono text-[10px] text-neutral-300"
+                >02. BROADCAST</span
+              >
+              <span
+                class="px-2.5 py-1 bg-obsidian border border-slateborder font-mono text-[10px] text-neutral-300"
+                >05. EDUCATION</span
+              >
+              <span
+                class="px-2.5 py-1 bg-obsidian border border-slateborder font-mono text-[10px] text-neutral-300"
+                >04. NON-PROFIT</span
+              >
+            </div>
+            <div class="lg:col-span-2 lg:text-right">
+              <span
+                class="font-mono text-xs text-white group-hover:text-accent"
+              >
+                <a
+                  href="https://www.youtube.com/watch?v=XZyk4oiMwxM&list=PLo1X0oY8yxUgiwaEzr495Ui6oC60QX6-1"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-inherit no-underline"
+                  >VIEW SPECS →</a
+                >
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+       6. ABOUT, ETHOS & EDUCATION / NON-PROFIT COMMITMENT
+  ====================================================================== -->
+    <section
+      id="about"
+      class="py-24 md:py-32 border-b border-slateborder bg-charcoal"
+    >
+      <div
+        class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start"
+      >
+        <div class="lg:col-span-5">
+          <span class="font-mono text-xs text-accent uppercase tracking-widest"
+            >About Power Project LLC</span
+          >
+          <h2
+            class="font-display text-3xl md:text-5xl font-bold tracking-tight mt-3 leading-tight"
+          >
+            Built like an engineering firm. Driven like an art house.
+          </h2>
+        </div>
+
+        <div class="lg:col-span-7 space-y-6 text-neutral-300 leading-relaxed">
+          <p class="text-lg">
+            Creative ventures rarely fail from a lack of ideas, they stall in
+            the gap between vision and infrastructure. Power Project LLC bridges
+            that divide by housing creative production, broadcast engineering,
+            physical studio procurement, and consumer product manufacturing
+            under one operational roof. It's a one stop shop for creative
+            projects.
+          </p>
+          <p class="text-neutral-400">
+            Through our
+            <strong class="text-white">Consultancy &amp; Sector Support</strong>
+            practice, we also reserve dedicated capacity for schools,
+            universities, and non-profit organizations, helping mission-driven
+            teams build accessible media labs, secure equipment grants, and tell
+            high-impact stories.
+          </p>
+
+          <!-- Key Metrics Strip -->
+          <div
+            class="pt-8 mt-8 border-t border-slateborder grid grid-cols-3 gap-6"
+          >
+            <div>
+              <p class="font-display text-3xl md:text-4xl font-bold text-white">
+                06
+              </p>
+              <p class="font-mono text-xs text-neutral-500 uppercase mt-1">
+                Integrated Divisions
+              </p>
+            </div>
+            <div>
+              <p class="font-display text-3xl md:text-4xl font-bold text-white">
+                360°
+              </p>
+              <p class="font-mono text-xs text-neutral-500 uppercase mt-1">
+                Concept to Fulfillment
+              </p>
+            </div>
+            <div>
+              <p class="font-display text-3xl md:text-4xl font-bold text-white">
+                B2B + B2C
+              </p>
+              <p class="font-mono text-xs text-neutral-500 uppercase mt-1">
+                Enterprise &amp; Retail
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+     7. SMART MULTI-DIVISION INQUIRY & CONTACT ROUTER
+====================================================================== -->
+    <section
+      id="contact"
+      class="py-24 md:py-32 bg-white text-black border-t border-neutral-200"
+    >
+      <div
+        class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-16"
+      >
+        <!-- Left Info Column -->
+        <div class="lg:col-span-5 flex flex-col justify-between">
+          <div>
+            <span
+              class="font-mono text-xs text-accent uppercase tracking-widest"
+              >Initiate Contact</span
+            >
+            <h2
+              class="font-display text-4xl md:text-5xl font-bold tracking-tight text-black mt-3"
+            >
+              Start a Conversation.
+            </h2>
+            <p class="text-neutral-700 mt-4 leading-relaxed">
+              Select the primary division your inquiry relates to. Your brief
+              will be routed directly to our technical, production, consultancy,
+              or product fulfillment lead.
+            </p>
+          </div>
+
+          <div
+            class="mt-12 space-y-4 font-mono text-xs text-neutral-700 border-t border-neutral-200 pt-8"
+          >
+            <div>
+              <span class="text-neutral-500 block"
+                >GENERAL &amp; NEW BUSINESS</span
+              >
+              <a
+                href="mailto:hello@ponderproject.com"
+                class="text-black hover:text-accent text-sm"
+                >hello@ponderproject.com</a
+              >
+            </div>
+            <div>
+              <span class="text-neutral-500 block"
+                >EDUCATION &amp; NON-PROFIT DESK</span
+              >
+              <a
+                href="mailto:impact@ponderproject.com"
+                class="text-black hover:text-accent text-sm"
+                >impact@ponderproject.com</a
+              >
+            </div>
+            <div>
+              <span class="text-neutral-500 block"
+                >WHOLESALE &amp; CAMPAIGN MERCH</span
+              >
+              <a
+                href="mailto:products@ponderproject.com"
+                class="text-black hover:text-accent text-sm"
+                >products@ponderproject.com</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Interactive Form -->
+        <div
+          class="lg:col-span-7 bg-neutral-50 border border-neutral-200 p-8 md:p-10"
+        >
+          <form
+            onsubmit="
+              event.preventDefault();
+              document.getElementById('form-status').classList.remove('hidden');
+            "
+            class="space-y-6"
+          >
+            <div>
+              <label
+                class="block font-mono text-xs uppercase tracking-wider text-neutral-700 mb-3"
+              >
+                01. Select Primary Division
+              </label>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                <label class="cursor-pointer">
+                  <input
+                    type="radio"
+                    name="division"
+                    value="01"
+                    class="peer sr-only"
+                    checked
+                  />
+                  <div
+                    class="p-3 border border-neutral-300 bg-white text-xs font-mono text-neutral-700 peer-checked:border-black peer-checked:bg-black peer-checked:text-white transition"
+                  >
+                    01. Media Production &amp; Film
+                  </div>
+                </label>
+                <label class="cursor-pointer">
+                  <input
+                    type="radio"
+                    name="division"
+                    value="02"
+                    class="peer sr-only"
+                  />
+                  <div
+                    class="p-3 border border-neutral-300 bg-white text-xs font-mono text-neutral-700 peer-checked:border-black peer-checked:bg-black peer-checked:text-white transition"
+                  >
+                    02. Studio Design &amp; Procurement
+                  </div>
+                </label>
+                <label class="cursor-pointer">
+                  <input
+                    type="radio"
+                    name="division"
+                    value="03"
+                    class="peer sr-only"
+                  />
+                  <div
+                    class="p-3 border border-neutral-300 bg-white text-xs font-mono text-neutral-700 peer-checked:border-black peer-checked:bg-black peer-checked:text-white transition"
+                  >
+                    03. Strategic Design &amp; Branding
+                  </div>
+                </label>
+                <label class="cursor-pointer">
+                  <input
+                    type="radio"
+                    name="division"
+                    value="04"
+                    class="peer sr-only"
+                  />
+                  <div
+                    class="p-3 border border-neutral-300 bg-white text-xs font-mono text-neutral-700 peer-checked:border-black peer-checked:bg-black peer-checked:text-white transition"
+                  >
+                    04. Digital &amp; Interactive Media
+                  </div>
+                </label>
+                <label class="cursor-pointer">
+                  <input
+                    type="radio"
+                    name="division"
+                    value="05"
+                    class="peer sr-only"
+                  />
+                  <div
+                    class="p-3 border border-neutral-300 bg-white text-xs font-mono text-neutral-700 peer-checked:border-black peer-checked:bg-black peer-checked:text-white transition"
+                  >
+                    05. Consultancy / Edu &amp; Non-Profit
+                  </div>
+                </label>
+                <label class="cursor-pointer">
+                  <input
+                    type="radio"
+                    name="division"
+                    value="06"
+                    class="peer sr-only"
+                  />
+                  <div
+                    class="p-3 border border-neutral-300 bg-white text-xs font-mono text-neutral-700 peer-checked:border-black peer-checked:bg-black peer-checked:text-white transition"
+                  >
+                    06. Campaign &amp; Creative Products
+                  </div>
+                </label>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+              <div>
+                <label
+                  class="block font-mono text-xs uppercase tracking-wider text-neutral-700 mb-2"
+                  >Name</label
+                >
+                <input
+                  type="text"
+                  required
+                  placeholder="Alex Rivera"
+                  class="w-full bg-white border border-neutral-300 px-4 py-3 text-sm text-black placeholder:text-neutral-400 focus:outline-none focus:border-black"
+                />
+              </div>
+              <div>
+                <label
+                  class="block font-mono text-xs uppercase tracking-wider text-neutral-700 mb-2"
+                  >Email</label
+                >
+                <input
+                  type="email"
+                  required
+                  placeholder="alex@organization.org"
+                  class="w-full bg-white border border-neutral-300 px-4 py-3 text-sm text-black placeholder:text-neutral-400 focus:outline-none focus:border-black"
+                />
+              </div>
+            </div>
+
+            <div>
+              <label
+                class="block font-mono text-xs uppercase tracking-wider text-neutral-700 mb-2"
+                >Organization / Institution (Optional)</label
+              >
+              <input
+                type="text"
+                placeholder="Company, School, Non-Profit, or Creator Channel"
+                class="w-full bg-white border border-neutral-300 px-4 py-3 text-sm text-black placeholder:text-neutral-400 focus:outline-none focus:border-black"
+              />
+            </div>
+
+            <div>
+              <label
+                class="block font-mono text-xs uppercase tracking-wider text-neutral-700 mb-2"
+                >Project Scope &amp; Timeline</label
+              >
+              <textarea
+                rows="4"
+                required
+                placeholder="Tell us about your studio space, broadcast needs, production timeline, or custom product run..."
+                class="w-full bg-white border border-neutral-300 px-4 py-3 text-sm text-black placeholder:text-neutral-400 focus:outline-none focus:border-black"
+              ></textarea>
+            </div>
+
+            <button
+              type="submit"
+              class="w-full py-4 bg-black text-white font-mono text-xs uppercase tracking-widest font-medium hover:bg-accent hover:text-white transition-colors"
+            >
+              Transmit Inquiry →
+            </button>
+
+            <p
+              id="form-status"
+              class="hidden font-mono text-xs text-black text-center pt-2"
+            >
+              ✓ Inquiry logged. A Ponder Project division lead will respond
+              within 1 business day.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+       8. ARCHITECTURAL FOOTER
+  ====================================================================== -->
+    <footer
+      class="border-t border-slateborder bg-obsidian py-16 text-xs text-neutral-500"
+    >
+      <div class="max-w-7xl mx-auto px-6">
+        <div
+          class="grid grid-cols-1 md:grid-cols-4 gap-10 pb-12 border-b border-slateborder"
+        >
+          <div class="md:col-span-2">
+            <span
+              class="font-display font-bold text-white text-lg tracking-tight"
+              >PONDER PROJECT LLC</span
+            >
+            <p class="mt-3 max-w-sm text-neutral-400 leading-relaxed">
+              A registered multidisciplinary holding company operating across
+              media production, broadcast engineering, studio architecture,
+              logistics, sector consultancy, and creative product design.
+            </p>
+          </div>
+
+          <div>
+            <span class="font-mono uppercase text-neutral-300 block mb-3"
+              >Divisions</span
+            >
+            <ul class="space-y-2">
+              <li>
+                <a href="#divisions" class="hover:text-white"
+                  >01. Media Production &amp; Film</a
+                >
+              </li>
+              <li>
+                <a href="#divisions" class="hover:text-white"
+                  >02. Studio Design &amp; Procurement</a
+                >
+              </li>
+              <li>
+                <a href="#divisions" class="hover:text-white"
+                  >03. Strategic Design &amp; Branding</a
+                >
+              </li>
+              <li>
+                <a href="#divisions" class="hover:text-white"
+                  >04. Digital &amp; Interactive Media</a
+                >
+              </li>
+              <li>
+                <a href="#divisions" class="hover:text-white"
+                  >05. Consultancy, Edu &amp; Non-Profit</a
+                >
+              </li>
+              <li>
+                <a href="#products" class="hover:text-white"
+                  >06. Campaign &amp; Creative Products</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <span class="font-mono uppercase text-neutral-300 block mb-3"
+              >Company</span
+            >
+            <ul class="space-y-2">
+              <li>
+                <a href="#work" class="hover:text-white">Selected Works</a>
+              </li>
+              <li>
+                <a href="#products" class="hover:text-white">Product Catalog</a>
+              </li>
+              <li>
+                <a href="#about" class="hover:text-white">Ethos &amp; Impact</a>
+              </li>
+              <li>
+                <a href="#contact" class="hover:text-white"
+                  >Contact &amp; RFPs</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div
+          class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 font-mono text-[11px]"
+        >
+          <p>© 2026 Ponder Project LLC. All Rights Reserved.</p>
+          <div class="flex gap-6">
+            <a href="#" class="hover:text-white">Privacy Policy</a>
+            <a href="#" class="hover:text-white">Terms of Service</a>
+            <a href="#" class="hover:text-white">Accessibility</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
